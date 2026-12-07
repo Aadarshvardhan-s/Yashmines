@@ -1,0 +1,1687 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IRONCORE MINERALS | Industrial Materials</title>
+<meta name="description" content="Premium iron ore and mineral supply. Explore products, specifications and request quotations.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --navy: #101d2c;
+  --navy2: #17283a;
+  --orange: #c9783c;
+  --orange-light: #e9a36d;
+  --white: #ffffff;
+  --light: #f4f5f6;
+  --grey: #697581;
+  --border: #e2e6e9;
+  --green: #26835b;
+  --shadow: 0 12px 35px rgba(16,29,44,.08);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  color: var(--navy);
+  background: var(--white);
+}
+
+button, input, select, textarea {
+  font: inherit;
+}
+
+button { cursor: pointer; }
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.container {
+  width: min(1160px, 90%);
+  margin: auto;
+}
+
+/* NAVIGATION */
+
+header {
+  background: var(--white);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar {
+  height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-family: 'Manrope', sans-serif;
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.logo span { color: var(--orange); }
+
+.logo small {
+  display: block;
+  font-size: 9px;
+  letter-spacing: 3px;
+  color: var(--grey);
+  font-weight: 600;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-links a {
+  font-size: 13px;
+  font-weight: 600;
+  color: #52606d;
+  transition: .2s;
+}
+
+.nav-links a:hover { color: var(--orange); }
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.cart-button {
+  border: 1px solid var(--border);
+  background: white;
+  padding: 10px 15px;
+  border-radius: 5px;
+  font-weight: 700;
+}
+
+.cart-count {
+  color: var(--orange);
+  margin-left: 5px;
+}
+
+.menu-toggle {
+  display: none;
+  border: 0;
+  background: none;
+  font-size: 25px;
+}
+
+/* BUTTONS */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 13px 21px;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 700;
+  border: 1px solid transparent;
+  transition: .2s;
+}
+
+.btn-primary {
+  background: var(--orange);
+  color: white;
+}
+
+.btn-primary:hover {
+  background: #a95e2c;
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  background: transparent;
+  border-color: rgba(255,255,255,.45);
+  color: white;
+}
+
+.btn-dark {
+  background: var(--navy);
+  color: white;
+}
+
+.btn-light {
+  background: white;
+  border-color: var(--border);
+  color: var(--navy);
+}
+
+/* HERO */
+
+.hero {
+  background: var(--navy);
+  color: white;
+  padding: 105px 0 100px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  width: 430px;
+  height: 430px;
+  border: 1px solid rgba(255,255,255,.08);
+  border-radius: 50%;
+  right: -100px;
+  top: -100px;
+  box-shadow: 0 0 0 60px rgba(255,255,255,.025),
+              0 0 0 120px rgba(255,255,255,.02);
+  pointer-events: none;
+}
+
+.hero-content {
+  max-width: 720px;
+  position: relative;
+  z-index: 1;
+}
+
+.eyebrow {
+  color: var(--orange-light);
+  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(38px, 6vw, 68px);
+  line-height: 1.12;
+  letter-spacing: -2.5px;
+  margin-bottom: 23px;
+}
+
+.hero h1 span { color: var(--orange-light); }
+
+.hero p {
+  color: #c3ccd5;
+  max-width: 550px;
+  line-height: 1.8;
+  font-size: 15px;
+  margin-bottom: 32px;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.hero-stats {
+  display: flex;
+  gap: 55px;
+  margin-top: 65px;
+  padding-top: 30px;
+  border-top: 1px solid rgba(255,255,255,.15);
+}
+
+.stat strong {
+  display: block;
+  font-size: 25px;
+  font-family: 'Manrope', sans-serif;
+}
+
+.stat span {
+  color: #aeb9c4;
+  font-size: 11px;
+}
+
+/* COMMON SECTIONS */
+
+section { padding: 85px 0; }
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 25px;
+  margin-bottom: 35px;
+}
+
+.section-label {
+  color: var(--orange);
+  text-transform: uppercase;
+  font-size: 10px;
+  letter-spacing: 2.5px;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.section-heading h2 {
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(27px, 4vw, 39px);
+  letter-spacing: -1.5px;
+}
+
+.section-heading p {
+  color: var(--grey);
+  font-size: 13px;
+  max-width: 400px;
+  line-height: 1.7;
+}
+
+/* ABOUT */
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 65px;
+  align-items: center;
+}
+
+.about-panel {
+  background: var(--navy);
+  padding: 45px;
+  color: white;
+  min-height: 320px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.about-panel .big-number {
+  font-family: 'Manrope', sans-serif;
+  font-size: 75px;
+  font-weight: 800;
+  color: var(--orange-light);
+}
+
+.about-panel p {
+  color: #c2cbd4;
+  line-height: 1.7;
+  font-size: 13px;
+}
+
+.about-copy h2 {
+  font-family: 'Manrope', sans-serif;
+  font-size: 34px;
+  margin-bottom: 20px;
+  letter-spacing: -1.3px;
+}
+
+.about-copy p {
+  color: var(--grey);
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 17px;
+}
+
+.feature-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.feature {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.feature span {
+  color: var(--orange);
+  margin-right: 8px;
+}
+
+/* PRODUCTS */
+
+.products-section { background: var(--light); }
+
+.product-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.search-box, .filter-select {
+  background: white;
+  border: 1px solid var(--border);
+  padding: 12px 15px;
+  border-radius: 4px;
+  outline: none;
+  color: var(--navy);
+}
+
+.search-box {
+  flex: 1;
+  min-width: 180px;
+}
+
+.filter-select { min-width: 160px; }
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.product-card {
+  background: white;
+  border: 1px solid var(--border);
+  transition: .25s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow);
+}
+
+.product-art {
+  height: 180px;
+  background: #e8e9e8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.ore-shapes {
+  display: flex;
+  align-items: end;
+  gap: 7px;
+  transform: rotate(-5deg);
+}
+
+.ore-shapes span {
+  display: block;
+  width: 43px;
+  height: 55px;
+  background: linear-gradient(135deg,#ad7853,#604431);
+  clip-path: polygon(20% 0,100% 18%,85% 100%,0 75%);
+  box-shadow: 0 5px 10px rgba(0,0,0,.2);
+}
+
+.ore-shapes span:nth-child(2) {
+  width: 58px;
+  height: 75px;
+  background: linear-gradient(140deg,#c18b5c,#68412b);
+}
+
+.ore-shapes span:nth-child(3) {
+  width: 35px;
+  height: 43px;
+  background: linear-gradient(135deg,#8a6349,#3f3027);
+}
+
+.ore-shapes span:nth-child(4) {
+  width: 48px;
+  height: 60px;
+  background: linear-gradient(135deg,#b77e4d,#62402e);
+}
+
+.product-tag {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  background: var(--navy);
+  color: white;
+  font-size: 9px;
+  padding: 6px 9px;
+  letter-spacing: 1px;
+}
+
+.product-info { padding: 21px; }
+
+.product-category {
+  color: var(--orange);
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.product-info h3 {
+  font-family: 'Manrope', sans-serif;
+  font-size: 19px;
+  margin: 8px 0;
+}
+
+.product-info p {
+  color: var(--grey);
+  font-size: 12px;
+  line-height: 1.7;
+  min-height: 40px;
+}
+
+.product-meta {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid var(--border);
+  margin-top: 18px;
+  padding-top: 14px;
+  font-size: 11px;
+  color: var(--grey);
+}
+
+.product-meta strong { color: var(--navy); }
+
+.product-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.product-actions button {
+  flex: 1;
+  padding: 10px 5px;
+  font-size: 11px;
+}
+
+/* SPECIFICATIONS */
+
+.spec-section { background: white; }
+
+.table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--border);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 650px;
+}
+
+th {
+  background: var(--navy);
+  color: white;
+  padding: 17px;
+  text-align: left;
+  font-size: 11px;
+  letter-spacing: .5px;
+}
+
+td {
+  padding: 16px 17px;
+  border-bottom: 1px solid var(--border);
+  font-size: 12px;
+}
+
+tr:last-child td { border-bottom: 0; }
+
+tr:nth-child(even) { background: #f8f9fa; }
+
+.status {
+  color: var(--green);
+  font-weight: 700;
+}
+
+/* LAB REPORT */
+
+.lab-section { background: var(--light); }
+
+.lab-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.lab-card {
+  background: white;
+  padding: 25px;
+  border: 1px solid var(--border);
+}
+
+.lab-icon {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  background: #f8eee7;
+  color: var(--orange);
+  font-weight: 800;
+  margin-bottom: 18px;
+}
+
+.lab-card h3 { font-size: 15px; margin-bottom: 9px; }
+
+.lab-card p {
+  color: var(--grey);
+  font-size: 12px;
+  line-height: 1.7;
+  margin-bottom: 18px;
+}
+
+/* PROCESS */
+
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 20px;
+}
+
+.process-item {
+  border-top: 2px solid var(--orange);
+  padding-top: 20px;
+}
+
+.process-number {
+  color: var(--orange);
+  font-family: 'Manrope', sans-serif;
+  font-size: 32px;
+  font-weight: 800;
+}
+
+.process-item h3 { font-size: 15px; margin: 12px 0; }
+
+.process-item p {
+  color: var(--grey);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* CONTACT */
+
+.contact-section {
+  background: var(--navy);
+  color: white;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  gap: 60px;
+}
+
+.contact-copy h2 {
+  font-family: 'Manrope', sans-serif;
+  font-size: 38px;
+  margin-bottom: 20px;
+}
+
+.contact-copy p {
+  color: #b6c1cc;
+  font-size: 13px;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+.contact-detail {
+  border-top: 1px solid rgba(255,255,255,.15);
+  padding: 15px 0;
+  font-size: 13px;
+}
+
+.contact-detail span {
+  display: block;
+  color: #aeb9c4;
+  font-size: 11px;
+  margin-bottom: 5px;
+}
+
+.contact-form {
+  background: white;
+  padding: 32px;
+  color: var(--navy);
+}
+
+.contact-form h3 {
+  font-family: 'Manrope', sans-serif;
+  font-size: 22px;
+  margin-bottom: 23px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.form-group { margin-bottom: 15px; }
+
+.form-group label {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  margin-bottom: 7px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--border);
+  outline: none;
+  font-size: 12px;
+  background: #fafafa;
+  border-radius: 3px;
+}
+
+.form-group textarea {
+  min-height: 95px;
+  resize: vertical;
+}
+
+.contact-form button { width: 100%; }
+
+/* FOOTER */
+
+footer {
+  background: #0a1420;
+  color: white;
+  padding: 35px 0;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+footer p {
+  color: #9aa8b5;
+  font-size: 11px;
+}
+
+/* MODALS */
+
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(5,13,22,.7);
+  z-index: 300;
+  padding: 20px;
+  overflow-y: auto;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal.active { display: flex; }
+
+.modal-box {
+  width: min(600px,100%);
+  background: white;
+  padding: 30px;
+  position: relative;
+  border-radius: 5px;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.modal-close {
+  position: absolute;
+  right: 18px;
+  top: 12px;
+  background: none;
+  border: 0;
+  font-size: 25px;
+}
+
+.modal-box h2 {
+  font-family: 'Manrope', sans-serif;
+  margin-bottom: 15px;
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 12px;
+}
+
+.detail-row span { color: var(--grey); }
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+  border-bottom: 1px solid var(--border);
+  padding: 14px 0;
+  font-size: 12px;
+}
+
+.cart-item input {
+  width: 55px;
+  padding: 7px;
+  border: 1px solid var(--border);
+}
+
+.remove-btn {
+  border: 0;
+  background: none;
+  color: #c04c42;
+  font-size: 11px;
+}
+
+.cart-total {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 0;
+  font-weight: 800;
+}
+
+.disclaimer {
+  background: #fff5eb;
+  color: #89552f;
+  padding: 12px;
+  font-size: 10px;
+  line-height: 1.6;
+  margin-top: 18px;
+}
+
+.toast {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  background: var(--navy);
+  color: white;
+  padding: 15px 22px;
+  font-size: 12px;
+  border-left: 3px solid var(--orange);
+  z-index: 500;
+  display: none;
+}
+
+.toast.show { display: block; }
+
+/* RESPONSIVE */
+
+@media(max-width:850px) {
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 76px;
+    left: 0;
+    width: 100%;
+    background: white;
+    padding: 25px 5%;
+    flex-direction: column;
+    align-items: flex-start;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .nav-links.open { display: flex; }
+  .menu-toggle { display: block; }
+
+  .about-grid, .contact-grid { grid-template-columns: 1fr; gap: 35px; }
+  .product-grid { grid-template-columns: repeat(2,1fr); }
+  .lab-grid { grid-template-columns: repeat(2,1fr); }
+}
+
+@media(max-width:560px) {
+  .hero { padding: 75px 0; }
+  .hero h1 { letter-spacing: -1.5px; }
+  .hero-stats { gap: 20px; flex-wrap: wrap; }
+  section { padding: 65px 0; }
+  .section-heading { align-items: flex-start; flex-direction: column; }
+  .product-grid, .lab-grid, .process-grid { grid-template-columns: 1fr; }
+  .feature-list { grid-template-columns: 1fr; }
+  .about-panel { padding: 30px; }
+  .form-row { grid-template-columns: 1fr; }
+  .contact-form { padding: 22px; }
+  .footer-content { flex-direction: column; align-items: flex-start; }
+  .nav-actions .cart-button { padding: 8px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container navbar">
+    <a href="#" class="logo">
+      IRONCORE<span>.</span>
+      <small>MINERALS & RESOURCES</small>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About Us</a>
+      <a href="#products">Products</a>
+      <a href="#specifications">Specifications</a>
+      <a href="#laboratory">Lab Reports</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="cart-button" onclick="openCart()">
+        Cart <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+  <div class="container">
+    <div class="hero-content">
+      <div class="eyebrow">Industrial Mineral Supply</div>
+      <h1>Strength Beneath.<br><span>Quality Above.</span></h1>
+      <p>
+        A reliable source for quality iron ore and mineral resources.
+        Explore our material range, technical specifications and
+        supply solutions for industrial requirements.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#products" class="btn btn-primary">Explore Products →</a>
+        <a href="#contact" class="btn btn-outline">Request Quotation</a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat">
+          <strong>04+</strong>
+          <span>Material Categories</span>
+        </div>
+        <div class="stat">
+          <strong>100%</strong>
+          <span>Specification Focus</span>
+        </div>
+        <div class="stat">
+          <strong>B2B</strong>
+          <span>Business Supply</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+  <div class="container about-grid">
+    <div class="about-panel">
+      <div class="eyebrow">Our Business</div>
+      <div class="big-number">01</div>
+      <p>
+        Connecting industrial requirements with mineral resources
+        through transparent specifications and professional service.
+      </p>
+    </div>
+
+    <div class="about-copy">
+      <div class="section-label">About Ironcore</div>
+      <h2>Built on Material Quality and Trust.</h2>
+      <p>
+        IRONCORE MINERALS is a demonstration concept for an industrial
+        mineral supply company. The platform is designed to make
+        product information, specifications and quotation enquiries
+        accessible to buyers.
+      </p>
+      <p>
+        Our catalogue showcases different iron ore categories with
+        technical information, indicative pricing and sample quality
+        parameters.
+      </p>
+
+      <div class="feature-list">
+        <div class="feature"><span>✓</span> Product Transparency</div>
+        <div class="feature"><span>✓</span> Technical Specifications</div>
+        <div class="feature"><span>✓</span> Buyer Enquiries</div>
+        <div class="feature"><span>✓</span> B2B Focus</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+
+<section class="products-section" id="products">
+  <div class="container">
+    <div class="section-heading">
+      <div>
+        <div class="section-label">Our Catalogue</div>
+        <h2>Explore Our Materials</h2>
+      </div>
+      <p>
+        Browse material categories and review indicative technical
+        specifications before requesting a quotation.
+      </p>
+    </div>
+
+    <div class="product-controls">
+      <input
+        class="search-box"
+        type="search"
+        id="searchInput"
+        placeholder="Search material..."
+        oninput="renderProducts()"
+      >
+
+      <select class="filter-select" id="categoryFilter" onchange="renderProducts()">
+        <option value="all">All Categories</option>
+        <option value="Lumps">Iron Ore Lumps</option>
+        <option value="Fines">Iron Ore Fines</option>
+        <option value="Pellets">Iron Ore Pellets</option>
+        <option value="Calibrated">Calibrated Ore</option>
+      </select>
+
+      <select class="filter-select" id="sortFilter" onchange="renderProducts()">
+        <option value="default">Sort By</option>
+        <option value="low">Price: Low to High</option>
+        <option value="high">Price: High to Low</option>
+      </select>
+    </div>
+
+    <div class="product-grid" id="productGrid"></div>
+
+    <div class="disclaimer">
+      DEMO NOTICE: All products, prices, grades, availability and
+      technical values displayed on this website are illustrative
+      sample data. They are not verified commercial offers.
+    </div>
+  </div>
+</section>
+
+<!-- SPECIFICATIONS -->
+
+<section class="spec-section" id="specifications">
+  <div class="container">
+    <div class="section-heading">
+      <div>
+        <div class="section-label">Technical Information</div>
+        <h2>Material Specifications</h2>
+      </div>
+      <p>
+        Compare sample material parameters. Actual specifications
+        must be confirmed through an authorised laboratory report.
+      </p>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Material</th>
+            <th>Fe Content</th>
+            <th>Size Range</th>
+            <th>Moisture</th>
+            <th>Silica</th>
+            <th>Alumina</th>
+          </tr>
+        </thead>
+        <tbody id="specTable"></tbody>
+      </table>
+    </div>
+
+    <div class="disclaimer">
+      The specifications below are fictional demonstration values.
+      Replace them with verified test results before publishing.
+    </div>
+  </div>
+</section>
+
+<!-- LAB REPORTS -->
+
+<section class="lab-section" id="laboratory">
+  <div class="container">
+    <div class="section-heading">
+      <div>
+        <div class="section-label">Quality Documentation</div>
+        <h2>Laboratory & Quality Reports</h2>
+      </div>
+      <p>
+        Access the demonstration report section for product quality
+        and material testing information.
+      </p>
+    </div>
+
+    <div class="lab-grid">
+      <div class="lab-card">
+        <div class="lab-icon">01</div>
+        <h3>Chemical Analysis</h3>
+        <p>
+          Sample information about iron content, silica, alumina
+          and other chemical parameters.
+        </p>
+        <button class="btn btn-light" onclick="showToast('Sample report is not uploaded yet.')">
+          View Sample Report
+        </button>
+      </div>
+
+      <div class="lab-card">
+        <div class="lab-icon">02</div>
+        <h3>Physical Analysis</h3>
+        <p>
+          Sample information about particle size, moisture and
+          physical characteristics.
+        </p>
+        <button class="btn btn-light" onclick="showToast('Sample report is not uploaded yet.')">
+          View Sample Report
+        </button>
+      </div>
+
+      <div class="lab-card">
+        <div class="lab-icon">03</div>
+        <h3>Quality Certificate</h3>
+        <p>
+          A demonstration section for verified quality certificates
+          and material documentation.
+        </p>
+        <button class="btn btn-light" onclick="showToast('Certificate is not uploaded yet.')">
+          View Certificate
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+
+<section>
+  <div class="container">
+    <div class="section-heading">
+      <div>
+        <div class="section-label">How It Works</div>
+        <h2>Simple Procurement Process</h2>
+      </div>
+    </div>
+
+    <div class="process-grid">
+      <div class="process-item">
+        <div class="process-number">01</div>
+        <h3>Explore Products</h3>
+        <p>Browse the available material categories and product details.</p>
+      </div>
+
+      <div class="process-item">
+        <div class="process-number">02</div>
+        <h3>Review Specifications</h3>
+        <p>Check material size, grade and technical parameters.</p>
+      </div>
+
+      <div class="process-item">
+        <div class="process-number">03</div>
+        <h3>Submit Enquiry</h3>
+        <p>Share your material requirements and desired quantity.</p>
+      </div>
+
+      <div class="process-item">
+        <div class="process-number">04</div>
+        <h3>Receive Quotation</h3>
+        <p>Discuss commercial terms and availability with the supplier.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact-section" id="contact">
+  <div class="container contact-grid">
+
+    <div class="contact-copy">
+      <div class="eyebrow">Get In Touch</div>
+      <h2>Let's Discuss Your Material Requirements.</h2>
+      <p>
+        Looking for iron ore or other mineral materials?
+        Submit an enquiry with your requirements.
+      </p>
+
+      <div class="contact-detail">
+        <span>Email</span>
+        info@ironcoreminerals.com
+      </div>
+
+      <div class="contact-detail">
+        <span>Phone</span>
+        +91 XXXXX XXXXX
+      </div>
+
+      <div class="contact-detail">
+        <span>Location</span>
+        India
+      </div>
+    </div>
+
+    <form class="contact-form" id="enquiryForm">
+      <h3>Request a Quotation</h3>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label>Full Name *</label>
+          <input type="text" name="name" required placeholder="Your name">
+        </div>
+
+        <div class="form-group">
+          <label>Company Name</label>
+          <input type="text" name="company" placeholder="Company">
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label>Email Address *</label>
+          <input type="email" name="email" required placeholder="Email">
+        </div>
+
+        <div class="form-group">
+          <label>Phone Number</label>
+          <input type="tel" name="phone" placeholder="Phone number">
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label>Material Required</label>
+          <select name="material">
+            <option>Iron Ore Lumps</option>
+            <option>Iron Ore Fines</option>
+            <option>Iron Ore Pellets</option>
+            <option>Calibrated Ore</option>
+            <option>Other</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Required Quantity</label>
+          <input type="text" name="quantity" placeholder="e.g. 500 MT">
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Additional Requirements</label>
+        <textarea name="message" placeholder="Tell us about your requirements..."></textarea>
+      </div>
+
+      <button type="submit" class="btn btn-primary">Submit Enquiry →</button>
+
+      <div class="disclaimer">
+        Demo form only. Information is not transmitted to a server.
+      </div>
+    </form>
+
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+  <div class="container footer-content">
+    <a href="#" class="logo">
+      IRONCORE<span>.</span>
+      <small>MINERALS & RESOURCES</small>
+    </a>
+    <p>© <span id="year"></span> IRONCORE MINERALS. Demo website.</p>
+    <p>Built for industrial business presentation.</p>
+  </div>
+</footer>
+
+<!-- PRODUCT MODAL -->
+
+<div class="modal" id="productModal">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal('productModal')">×</button>
+    <div class="section-label">Product Details</div>
+    <h2 id="modalProductName"></h2>
+    <p id="modalProductDescription" style="color:#697581;font-size:13px;line-height:1.7;margin-bottom:15px;"></p>
+    <div id="modalSpecifications"></div>
+    <div style="margin-top:20px;">
+      <button class="btn btn-primary" id="modalAddButton">Add to Cart</button>
+    </div>
+    <div class="disclaimer">
+      All displayed product information is illustrative demo data.
+    </div>
+  </div>
+</div>
+
+<!-- CART MODAL -->
+
+<div class="modal" id="cartModal">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal('cartModal')">×</button>
+    <div class="section-label">Your Selection</div>
+    <h2>Material Enquiry Cart</h2>
+    <div id="cartItems"></div>
+    <div class="cart-total">
+      <span>Estimated Total</span>
+      <span id="cartTotal">₹0</span>
+    </div>
+    <p style="font-size:11px;color:#697581;line-height:1.6;">
+      Indicative demo prices only. Final price depends on quantity,
+      grade, transportation and commercial terms.
+    </p>
+    <button class="btn btn-primary" style="width:100%;margin-top:18px;" onclick="checkout()">
+      Proceed to Enquiry
+    </button>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+
+/* PRODUCT DATA */
+
+const products = [
+  {
+    id: 1,
+    name: "Iron Ore Lumps",
+    category: "Lumps",
+    description: "Sample high-grade iron ore lumps for industrial applications.",
+    fe: "62%",
+    size: "10–40 mm",
+    moisture: "5%",
+    silica: "4%",
+    alumina: "2%",
+    stock: "1,000 MT",
+    price: 4500,
+    unit: "MT",
+    tag: "POPULAR"
+  },
+  {
+    id: 2,
+    name: "Iron Ore Fines",
+    category: "Fines",
+    description: "Sample iron ore fines suitable for industrial processing.",
+    fe: "60%",
+    size: "0–10 mm",
+    moisture: "7%",
+    silica: "5%",
+    alumina: "2.5%",
+    stock: "2,000 MT",
+    price: 3200,
+    unit: "MT",
+    tag: "AVAILABLE"
+  },
+  {
+    id: 3,
+    name: "Iron Ore Pellets",
+    category: "Pellets",
+    description: "Sample processed iron ore pellets for steel production.",
+    fe: "65%",
+    size: "8–16 mm",
+    moisture: "2%",
+    silica: "3%",
+    alumina: "1.5%",
+    stock: "500 MT",
+    price: 6200,
+    unit: "MT",
+    tag: "PREMIUM"
+  },
+  {
+    id: 4,
+    name: "Calibrated Ore",
+    category: "Calibrated",
+    description: "Sample calibrated iron ore with controlled size distribution.",
+    fe: "63%",
+    size: "5–18 mm",
+    moisture: "4%",
+    silica: "3.5%",
+    alumina: "2%",
+    stock: "750 MT",
+    price: 5100,
+    unit: "MT",
+    tag: "QUALITY"
+  }
+];
+
+/* CART */
+
+let cart = JSON.parse(localStorage.getItem("ironcoreCart") || "[]");
+
+function saveCart() {
+  localStorage.setItem("ironcoreCart", JSON.stringify(cart));
+  updateCartCount();
+}
+
+function updateCartCount() {
+  const count = cart.reduce((sum, item) => sum + item.quantity, 0);
+  document.getElementById("cartCount").textContent = count;
+}
+
+/* RENDER PRODUCTS */
+
+function renderProducts() {
+  const grid = document.getElementById("productGrid");
+  const search = document.getElementById("searchInput").value.toLowerCase();
+  const category = document.getElementById("categoryFilter").value;
+  const sort = document.getElementById("sortFilter").value;
+
+  let filtered = products.filter(product => {
+    const matchesSearch =
+      product.name.toLowerCase().includes(search) ||
+      product.description.toLowerCase().includes(search);
+
+    const matchesCategory =
+      category === "all" || product.category === category;
+
+    return matchesSearch && matchesCategory;
+  });
+
+  if (sort === "low") {
+    filtered.sort((a,b) => a.price - b.price);
+  }
+
+  if (sort === "high") {
+    filtered.sort((a,b) => b.price - a.price);
+  }
+
+  if (!filtered.length) {
+    grid.innerHTML = "<p>No matching materials found.</p>";
+    return;
+  }
+
+  grid.innerHTML = filtered.map(product => `
+    <article class="product-card">
+      <div class="product-art">
+        <div class="product-tag">${product.tag}</div>
+        <div class="ore-shapes">
+          <span></span><span></span><span></span><span></span>
+        </div>
+      </div>
+
+      <div class="product-info">
+        <div class="product-category">${product.category}</div>
+        <h3>${product.name}</h3>
+        <p>${product.description}</p>
+
+        <div class="product-meta">
+          <span>Fe Content</span>
+          <strong>${product.fe}</strong>
+        </div>
+
+        <div class="product-meta">
+          <span>Size</span>
+          <strong>${product.size}</strong>
+        </div>
+
+        <div class="product-meta">
+          <span>Indicative Price</span>
+          <strong>₹${product.price.toLocaleString("en-IN")} / MT</strong>
+        </div>
+
+        <div class="product-actions">
+          <button class="btn btn-light" onclick="showProduct(${product.id})">
+            View Details
+          </button>
+          <button class="btn btn-primary" onclick="addToCart(${product.id})">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+    </article>
+  `).join("");
+}
+
+/* SPECIFICATION TABLE */
+
+function renderSpecifications() {
+  document.getElementById("specTable").innerHTML =
+    products.map(product => `
+      <tr>
+        <td><strong>${product.name}</strong></td>
+        <td>${product.fe}</td>
+        <td>${product.size}</td>
+        <td>${product.moisture}</td>
+        <td>${product.silica}</td>
+        <td>${product.alumina}</td>
+      </tr>
+    `).join("");
+}
+
+/* PRODUCT DETAILS */
+
+function showProduct(id) {
+  const product = products.find(p => p.id === id);
+
+  if (!product) return;
+
+  document.getElementById("modalProductName").textContent = product.name;
+  document.getElementById("modalProductDescription").textContent = product.description;
+
+  const specifications = [
+    ["Iron (Fe) Content", product.fe],
+    ["Size Range", product.size],
+    ["Moisture", product.moisture],
+    ["Silica (SiO2)", product.silica],
+    ["Alumina (Al2O3)", product.alumina],
+    ["Indicative Stock", product.stock],
+    ["Indicative Price", "₹" + product.price.toLocaleString("en-IN") + " / MT"]
+  ];
+
+  document.getElementById("modalSpecifications").innerHTML =
+    specifications.map(([label,value]) => `
+      <div class="detail-row">
+        <span>${label}</span>
+        <strong>${value}</strong>
+      </div>
+    `).join("");
+
+  document.getElementById("modalAddButton").onclick = () => {
+    addToCart(id);
+    closeModal("productModal");
+  };
+
+  openModal("productModal");
+}
+
+/* ADD TO CART */
+
+function addToCart(id) {
+  const product = products.find(p => p.id === id);
+
+  if (!product) return;
+
+  const existing = cart.find(item => item.id === id);
+
+  if (existing) {
+    existing.quantity += 1;
+  } else {
+    cart.push({
+      id: product.id,
+      quantity: 1
+    });
+  }
+
+  saveCart();
+  showToast(product.name + " added to cart.");
+}
+
+/* OPEN CART */
+
+function openCart() {
+  renderCart();
+  openModal("cartModal");
+}
+
+function renderCart() {
+  const cartItems = document.getElementById("cartItems");
+
+  if (!cart.length) {
+    cartItems.innerHTML =
+      '<p style="color:#697581;font-size:13px;padding:20px 0;">Your cart is empty.</p>';
+
+    document.getElementById("cartTotal").textContent = "₹0";
+    return;
+  }
+
+  let total = 0;
+
+  cartItems.innerHTML = cart.map(item => {
+    const product = products.find(p => p.id === item.id);
+
+    if (!product) return "";
+
+    total += product.price * item.quantity;
+
+    return `
+      <div class="cart-item">
+        <div style="flex:1">
+          <strong>${product.name}</strong>
+          <div style="color:#697581;margin-top:5px;">
+            ₹${product.price.toLocaleString("en-IN")} / MT
+          </div>
+        </div>
+
+        <input
+          type="number"
+          min="1"
+          value="${item.quantity}"
+          onchange="changeQuantity(${item.id},this.value)"
+        >
+
+        <button class="remove-btn" onclick="removeItem(${item.id})">
+          Remove
+        </button>
+      </div>
+    `;
+  }).join("");
+
+  document.getElementById("cartTotal").textContent =
+    "₹" + total.toLocaleString("en-IN");
+}
+
+/* CART QUANTITY */
+
+function changeQuantity(id, quantity) {
+  const item = cart.find(p => p.id === id);
+
+  if (!item) return;
+
+  item.quantity = Math.max(1, parseInt(quantity) || 1);
+
+  saveCart();
+  renderCart();
+}
+
+function removeItem(id) {
+  cart = cart.filter(item => item.id !== id);
+  saveCart();
+  renderCart();
+  showToast("Item removed.");
+}
+
+/* DEMO CHECKOUT */
+
+function checkout() {
+  if (!cart.length) {
+    showToast("Your cart is empty.");
+    return;
+  }
+
+  const enquiry = cart.map(item => {
+    const product = products.find(p => p.id === item.id);
+    return product.name + " — " + item.quantity + " MT";
+  }).join("\n");
+
+  const message =
+    "Your demo enquiry:\n\n" +
+    enquiry +
+    "\n\nThis is a demonstration only. No order or payment has been placed.";
+
+  alert(message);
+
+  closeModal("cartModal");
+}
+
+/* CONTACT FORM */
+
+document.getElementById("enquiryForm").addEventListener("submit", function(event) {
+  event.preventDefault();
+
+  const formData = new FormData(this);
+  const name = formData.get("name");
+
+  alert(
+    "Thank you, " + name + "!\n\n" +
+    "Your demo enquiry has been received in this browser session.\n" +
+    "No information has been sent to a server."
+  );
+
+  this.reset();
+});
+
+/* MODALS */
+
+function openModal(id) {
+  document.getElementById(id).classList.add("active");
+  document.body.style.overflow = "hidden";
+}
+
+function closeModal(id) {
+  document.getElementById(id).classList.remove("active");
+  document.body.style.overflow = "";
+}
+
+document.querySelectorAll(".modal").forEach(modal => {
+  modal.addEventListener("click", event => {
+    if (event.target === modal) {
+      modal.classList.remove("active");
+      document.body.style.overflow = "";
+    }
+  });
+});
+
+/* TOAST MESSAGE */
+
+let toastTimer;
+
+function showToast(message) {
+  const toast = document.getElementById("toast");
+
+  toast.textContent = message;
+  toast.classList.add("show");
+
+  clearTimeout(toastTimer);
+
+  toastTimer = setTimeout(() => {
+    toast.classList.remove("show");
+  }, 2500);
+}
+
+/* MOBILE MENU */
+
+function toggleMenu() {
+  document.getElementById("navLinks").classList.toggle("open");
+}
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+  link.addEventListener("click", () => {
+    document.getElementById("navLinks").classList.remove("open");
+  });
+});
+
+/* INITIALIZE */
+
+document.getElementById("year").textContent = new Date().getFullYear();
+
+renderProducts();
+renderSpecifications();
+updateCartCount();
+
+</script>
+
+</body>
+</html>
